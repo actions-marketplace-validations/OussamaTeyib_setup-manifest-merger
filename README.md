@@ -1,5 +1,9 @@
 # setup-manifest-merger
 
+[![Build](https://github.com/OussamaTeyib/setup-manifest-merger/actions/workflows/build.yml/badge.svg)](https://github.com/OussamaTeyib/setup-manifest-merger/actions/workflows/build.yml)
+[![CodeQL](https://github.com/OussamaTeyib/setup-manifest-merger/actions/workflows/codeql.yml/badge.svg)](https://github.com/OussamaTeyib/setup-manifest-merger/actions/workflows/codeql.yml)
+[![Test](https://github.com/OussamaTeyib/setup-manifest-merger/actions/workflows/test.yml/badge.svg)](https://github.com/OussamaTeyib/setup-manifest-merger/actions/workflows/test.yml)
+
 A GitHub Action that downloads [Android Manifest Merger by distriqt](https://github.com/distriqt/android-manifest-merger) from GitHub releases and adds a `manifest-merger` launcher to `PATH`.
 
 ---
@@ -30,10 +34,10 @@ A GitHub Action that downloads [Android Manifest Merger by distriqt](https://git
 # Install dependencies
 npm install
 
-# Build the project (TypeScript type checking)
+# Build the project
 npm run build
 
-# Package the project (bundle with ncc)
+# Package the project
 npm run package
 
 # Build and package in one command
